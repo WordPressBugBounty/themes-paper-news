@@ -4,10 +4,10 @@ Theme URI: https://themeansar.com/free-themes/papernews/
 Author: Themeansar
 Author URI: https://themeansar.com
 Description: Paper News is a fast, clean, modern-looking Best Responsive News Magazine WordPress theme. The theme is fully widgetized, so users can manage the content by using easy to use widgets. Paper News is suitable for dynamic news, newspapers, magazine, publishers, blogs, editors, online and gaming magazines, newsportals,personal blogs, newspaper, publishing or review siteand any creative website. Paper News is SEO friendly, WPML,Gutenberg, translation and RTL ready. Live preview : https://demos.themeansar.com/newsair/papernews/ and documentation at https://docs.themeansar.com/docs/newsair/
-Version: 1.1
+Version: 1.2
 Requires PHP: 7.0
 Requires at least: 6.0
-Tested up to: 7.0
+Tested up to: 7.1
 License: GNU General Public License v3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 Template: newsair
@@ -206,6 +206,7 @@ body{
     word-wrap: break-word;
 	z-index: 5;
 	display: -webkit-box;
+	line-clamp: 3;
 	-webkit-line-clamp: 3;
 	-webkit-box-orient: vertical;
 	overflow: hidden;
@@ -282,6 +283,11 @@ footer .bs-widget-title .title::before{
     .bs-header-main .inner.responsive {
         min-height: 0;
         height: 20px;
+    }
+    .mainfeatured {
+        .col-lg-6:has(.homemain){
+            order: -1;
+        }
     }
 }
 @media (max-width: 767.98px) {

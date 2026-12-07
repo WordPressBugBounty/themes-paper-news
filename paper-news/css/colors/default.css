@@ -1,13 +1,15 @@
 :root {
- --secondary-color	: #0F1012;
-  --head-color: #212121;
-  --stext-color: #000;
-  --text-color: #718096;
-  --wtext-color: #fff;
-  --bg-color: #fff;
-  --box-color: #fff;
-  --wrap-color: #fff;
-  --bor-color: #e2e8f0;
+	--secondary-color	: #0F1012;
+	--pri-color: #ed1515;
+	--grady-color: #ed1515;
+	--head-color: #212121;
+	--stext-color: #000;
+	--text-color: #718096;
+	--wtext-color: #fff;
+	--bg-color: #fff;
+	--box-color: #fff;
+	--wrap-color: #fff;
+	--bor-color: #e2e8f0;
 }
 ::selection {
 	color: white;
